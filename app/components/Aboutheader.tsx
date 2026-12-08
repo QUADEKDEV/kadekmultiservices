@@ -21,7 +21,8 @@ const Aboutheader = () => {
           animate={{ opacity: 1, y: 0 }}
           className="text-amber-400 font-medium tracking-[0.4em] uppercase text-sm mt-42 block"
         >
-          Since 2023
+          About Us
+          {/* Since 2023 */}
         </motion.span>
         <motion.h1
           initial={{ opacity: 0, y: 20 }}

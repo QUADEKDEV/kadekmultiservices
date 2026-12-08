@@ -34,13 +34,13 @@ const Team = () => {
               img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1974&auto=format&fit=crop",
             },
             {
-              name: "A.M. Ibrahim",
-              role: "Engineering Survey Specialist",
+              name: "A.M. Adeola",
+              role: "Senior Technical Assistant",
               img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1974&auto=format&fit=crop",
             },
             {
               name: "P.J. Amina",
-              role: "Hydrographic Survey Consultant",
+              role: "Technical Asistant II",
               img: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1976&auto=format&fit=crop",
             },
           ].map((member, idx) => (
