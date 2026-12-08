@@ -1,5 +1,5 @@
-"use client"
-import { motion } from 'framer-motion';
+"use client";
+import { motion } from "framer-motion";
 
 const Team = () => {
   return (
@@ -26,7 +26,7 @@ const Team = () => {
             {
               name: "Surv. Q.A. Adejumobi(mnis)",
               role: "Principal Surveyor",
-              img: "/media/md.png",
+              img: "https://scontent.fiba2-3.fna.fbcdn.net/v/t39.30808-6/482067714_8396924810411154_6255578746977038545_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s960x960&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeHiIz8nfyczTMd3qN43hcBqs3WG7vmEkEezdYbu-YSQR-uliO9boENDpEtJbuctdzhj8xmRxLEct8dHjru3BEbZ&_nc_ohc=Y5ALEjvk3sEQ7kNvwH4NaeO&_nc_oc=Adr-9uK5v6S_csg67kT2Lr9lZ6HF8f3Xs1Ji8Fc__4eW1BaBMoaqA9bcV_XqY0uXlwc&_nc_zt=23&_nc_ht=scontent.fiba2-3.fna&_nc_gid=tpK5vIXaBt_N4XYygzG_gA&_nc_ss=7b3a8&oh=00_AQUN8LE7UYVys2jk8BqNOmRh-GVJvkYOIQbszcJIVGkphw&oe=6B1DD36C",
             },
             {
               name: "Chinwe O.T.",
@@ -72,6 +72,6 @@ const Team = () => {
       </div>
     </section>
   );
-}
+};
 
-export default Team
+export default Team;

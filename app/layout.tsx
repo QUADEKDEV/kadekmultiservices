@@ -15,11 +15,10 @@ const siteUrl = "https://www.kadekmultiservices.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-   title:"Kadek Multiservices Ltd.",
-  //  {
-  //   default: "Professional Land Surveyors in [Nigeria]",
-  //   template: "%s | [Kadek Multiservices Ltd.]",
-  // },
+  title: {
+    default: "Professional Land Surveyors in [Nigeria]",
+    template: "%s | [Kadek Multiservices Ltd.]",
+  },
   description:
     "Professional land surveying, boundary surveys, topographic surveys and land demarcation in [Osun State]. Contact our team for a survey quotation.",
   applicationName: "[Kadek Multiservices Ltd.]",
